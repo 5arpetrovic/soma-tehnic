@@ -1,0 +1,136 @@
+/* Fontovi – lokalno hostovani (bez spoljnih zahteva) */
+@font-face{font-family:Poppins;font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-latin-ext-300-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Poppins;font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/poppins-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --bg:#F4EDE3; --band:#EBE0D0; --line:#D8C6AC; --ph:#E3D5C1;
+  --ink:#3B2C1F; --brown:#5A4532; --muted:#6E5741; --label:#7A624A; --accent:#A88E70;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:Poppins,system-ui,sans-serif;
+  --header:77px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.8 var(--sans)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--brown);text-decoration:none}
+a:hover{color:#2E2219}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--ink);color:var(--bg);padding:10px 16px}
+.skip:focus{left:8px}
+
+.wrap{max-width:1100px;margin:0 auto;padding-left:32px;padding-right:32px}
+.section{padding-top:104px;padding-bottom:104px}
+.row{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.center{text-align:center}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,52px);line-height:1.05;margin-bottom:24px}
+.h2.big{font-size:clamp(42px,6vw,60px);line-height:1}
+.h2 em,.italic{font-style:italic}
+p+p{margin-top:16px}
+
+/* Dugmad */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 26px;border-radius:999px;font-size:15px;font-weight:400}
+.btn-solid{background:var(--brown);color:var(--bg)}
+.btn-solid:hover{background:var(--ink);color:var(--bg)}
+.btn-outline{border:1px solid var(--brown)}
+.btn-glass{background:rgba(244,237,227,.55)}
+
+/* Header */
+.header{position:sticky;top:0;z-index:10;background:rgba(244,237,227,.95);border-bottom:1px solid var(--ph);backdrop-filter:blur(6px)}
+.nav{max-width:1200px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-family:var(--serif);font-size:26px;letter-spacing:.18em;color:var(--ink);white-space:nowrap}
+.nav-links{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px;letter-spacing:.04em}
+.nav-cta{font-size:14px;padding:10px 22px}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:0;padding:0;color:var(--ink);cursor:pointer}
+.mobile-menu{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;padding:8px 32px 24px;font-size:18px;background:var(--bg);border-top:1px solid var(--ph);border-bottom:1px solid var(--ph);box-shadow:0 12px 24px rgba(59,44,31,.12)}
+.mobile-menu[hidden]{display:none}
+.mobile-menu a{padding:14px 0}
+.mobile-menu .btn{margin-top:10px;padding:14px 22px}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--header));min-height:520px;max-height:1000px;overflow:hidden;background:#D9C7AE}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.hero-actions{position:absolute;left:0;right:0;bottom:48px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px;padding:0 24px}
+
+/* Sekcije sa slikom */
+.band{background:var(--band)}
+.split{padding:96px 0}
+.split .row>img{flex:1 1 320px;min-width:0;max-width:460px;aspect-ratio:1/1;object-fit:cover}
+.split .row>div{flex:1 1 420px;min-width:0}
+.dark{background:var(--ink);color:var(--bg)}
+.quote{font-family:var(--serif);font-size:clamp(26px,3.4vw,34px);line-height:1.3;color:var(--ph)}
+
+/* Šta je SOMA */
+#tehnika{padding-bottom:72px}
+.lead{max-width:760px;margin:0 auto 48px;font-size:17px}
+.dims{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.dims li{background:var(--bg);padding:32px 28px}
+.dims h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.2;margin-bottom:10px}
+.dims p{font-size:15px;line-height:1.7}
+
+/* Tretman */
+.steps{padding-top:32px;display:flex;flex-wrap:wrap;gap:56px;align-items:stretch}
+.steps-img{flex:1 1 320px;display:flex;flex-direction:column;gap:16px}
+.steps-img img{flex:1 1 0;min-height:0;width:100%;object-fit:cover}
+.steps-txt{flex:1 1 480px;min-width:0}
+.steps-txt .h2{margin-bottom:32px}
+.step-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:28px}
+.step-list li{display:flex;gap:20px;border-top:1px solid var(--line);padding-top:22px}
+.step-list span{font-family:var(--serif);font-size:34px;line-height:1;color:var(--accent);min-width:28px}
+.step-list h3{font-weight:500;font-size:17px;line-height:1.5;margin-bottom:6px}
+.step-list p{font-size:15px;line-height:1.7}
+
+/* Biografija */
+.bio-txt{flex:1 1 480px;min-width:0}
+.bio-txt .h2{margin-bottom:0}
+.sub{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--brown);margin:10px 0 28px}
+.photo-ph{flex:1 1 340px;max-width:420px;aspect-ratio:3/4;background:var(--ph);border:1px dashed var(--accent)}
+
+/* Kontakt */
+#kontakt .section{align-items:stretch}
+.contact-txt{flex:1 1 380px;min-width:0}
+.contact-txt .h2{margin-bottom:32px}
+.contact{margin:0;display:grid;grid-template-columns:120px 1fr;gap:18px 24px}
+.contact dt{color:var(--label)}
+.contact dd{margin:0}
+.contact a{text-decoration:underline;text-underline-offset:3px}
+.contact-img{flex:1 1 420px;min-width:0;min-height:340px;max-height:480px;object-fit:cover}
+
+.footer{border-top:1px solid var(--line);padding:32px;text-align:center}
+.footer-logo{font-family:var(--serif);font-size:22px;letter-spacing:.2em;margin-bottom:8px}
+.small{max-width:760px;margin:0 auto;font-size:12px;line-height:1.7;color:var(--muted)}
+.small+.small{margin-top:12px}
+
+/* Mobilni */
+@media (max-width:760px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:inline-flex}
+  .nav{padding:12px 20px}
+  .logo{font-size:22px}
+  .mobile-menu{padding:8px 20px 24px}
+  .wrap{padding-left:20px;padding-right:20px}
+  .section{padding-top:72px;padding-bottom:72px}
+  .row{gap:36px}
+  .steps-img,.contact-img{display:none}
+  .hero{height:auto;min-height:0;aspect-ratio:3/4}
+  .hero-actions{bottom:18px}
+  .mobbg{position:relative;overflow:hidden}
+  .split .row>img.mobbg-img{position:absolute;inset:0;width:100%;max-width:none;height:100%;aspect-ratio:auto;filter:brightness(.38)}
+  .mobbg-txt{position:relative;color:var(--bg);text-align:center}
+  .mobbg-txt .quote{color:var(--ph)}
+  .photo-ph{max-width:none;width:100%}
+  .contact{grid-template-columns:1fr;gap:4px}
+  .contact dd{margin-bottom:14px}
+}

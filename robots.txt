@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# AI pretraživači su dobrodošli (AIO / GEO)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://soma-tehnic.rs/sitemap.xml
