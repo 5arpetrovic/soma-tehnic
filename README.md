@@ -8,9 +8,6 @@ One-page sajt za SOMA tehniku (Jelena Jocić). Čist HTML/CSS/JS, bez build kora
 3. Settings → Domains → dodaj `soma-tehnic.rs` i `www.soma-tehnic.rs`, pa kod registra domena podesi DNS kako Vercel kaže.
 
 ## Pre puštanja uživo – TODO
-- `index.html`, sekcija `#kontakt`: telefon (`tel:`), Viber i WhatsApp broj (format `381...` bez nule), e-mail, adresa, radno vreme.
-- Kad bude adresa: dodati `address` i `telephone` u JSON-LD (`HealthAndBeautyBusiness`) i u `llms.txt`.
-- Jelenina fotografija: `assets/img/jelena.webp` umesto `.photo-ph` bloka.
 - Google Search Console: dodati sajt i poslati `sitemap.xml`.
 
 ## Bezbednost
