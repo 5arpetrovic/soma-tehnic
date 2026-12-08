@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://soma-tehnic.rs/sitemap.xml
+Sitemap: https://www.soma-tehnic.com/sitemap.xml
