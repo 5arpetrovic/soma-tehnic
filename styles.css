@@ -96,7 +96,7 @@ p+p{margin-top:16px}
 .bio-txt{flex:1 1 480px;min-width:0}
 .bio-txt .h2{margin-bottom:0}
 .sub{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--brown);margin:10px 0 28px}
-.photo-ph{flex:1 1 340px;max-width:420px;aspect-ratio:3/4;background:var(--ph);border:1px dashed var(--accent)}
+.bio-img{flex:1 1 340px;min-width:0;max-width:420px;aspect-ratio:3/4;object-fit:cover}
 
 /* Kontakt */
 #kontakt .section{align-items:stretch}
@@ -130,7 +130,7 @@ p+p{margin-top:16px}
   .split .row>img.mobbg-img{position:absolute;inset:0;width:100%;max-width:none;height:100%;aspect-ratio:auto;filter:brightness(.38)}
   .mobbg-txt{position:relative;color:var(--bg);text-align:center}
   .mobbg-txt .quote{color:var(--ph)}
-  .photo-ph{max-width:none;width:100%}
+  .bio-img{max-width:none;width:100%}
   .contact{grid-template-columns:1fr;gap:4px}
   .contact dd{margin-bottom:14px}
 }
